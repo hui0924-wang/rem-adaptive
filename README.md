@@ -1,22 +1,22 @@
-## rem-adaptive
+## rem-adjuster
 
 **一个小巧的 rem 自适应工具与 Vue 插件，提供：**
 
 - 动态设置 HTML 根字体（基于设计稿宽度）
-- 将 px/数字 转换为 rem 的工具方法
+- 将 px/数字 转换为 rem 的工具方法,针对行内样式
 - 支持 Vue2 / Vue3 的插件安装方式
 
 **安装**
 使用 npm：
 
 ```bash
-npm install rem-adaptive --save
+npm install rem-adjuster --save
 ```
 
 或使用 yarn：
 
 ```bash
-yarn add rem-adaptive
+yarn add rem-adjuster
 ```
 
 **开发时请运行：**
@@ -30,7 +30,7 @@ npm test
 浏览器或模块化环境：
 
 ```javascript
-import ResponsiveRem, { setRem, ResponsiveRem as RR } from 'rem-adaptive';
+import ResponsiveRem, { setRem, ResponsiveRem as RR } from 'rem-adjuster';
 
 // 直接在页面中启动（会添加 resize 监听）
 const stop = setRem({ baseWidth: 1440, baseFontSize: 16 });
@@ -46,8 +46,8 @@ rem.convertStyles({ width: 16, zIndex: 10 });
 **Vue 插件**
 
 ```javascript
-import { default as RemPlugin } from 'rem-adaptive';
-// 或 import RemPlugin from 'rem-adaptive/dist/index.js'
+import { default as RemPlugin } from 'rem-adjuster';
+// 或 import RemPlugin from 'rem-adjuster/dist/index.js'
 
 // Vue 3
 const app = createApp(App);

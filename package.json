@@ -1,5 +1,5 @@
 {
-  "name": "rem-adaptive",
+  "name": "rem-adjuster",
   "version": "1.0.0",
   "description": "A utility for rem-based responsive design",
   "main": "dist/index.js",
