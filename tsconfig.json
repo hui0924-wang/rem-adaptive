@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "declarationDir": "dist",
+    "rootDir": "src",
+    "esModuleInterop": true,
+    "target": "ES2018",
+    "module": "ESNext",
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"]
+}

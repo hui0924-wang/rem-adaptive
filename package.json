@@ -1,0 +1,45 @@
+{
+  "name": "rem-adaptive",
+  "version": "1.0.0",
+  "description": "A utility for rem-based responsive design",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "build": "babel src --out-dir dist --extensions \".js,.jsx\"",
+    "types": "tsc -p tsconfig.json",
+    "prepare": "npm run build && npm run types"
+  },
+  "keywords": [
+    "rem",
+    "responsive",
+    "vue",
+    "plugin",
+    "adaptive"
+  ],
+  "author": "June",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hui0924-wang/rem-adaptive.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hui0924-wang/rem-adaptive/issues"
+  },
+  "homepage": "https://github.com/hui0924-wang/rem-adaptive#readme",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "jest": "^29.0.0",
+    "babel-jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0",
+    "typescript": "^5.1.6"
+  }
+}

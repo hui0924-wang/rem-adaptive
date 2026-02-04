@@ -1,0 +1,46 @@
+# dependencies
+/node_modules/
+
+# dotenv environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Test coverage
+/coverage/
+.nyc_output/
+
+# Jest cache
+/jest-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Build artifacts (OPTIONAL: dist is included in package files, so not ignored)
+/dist/
+
+# Misc
+*.log
+
+# MacOS
+.Spotlight-V100
+.Trashes
+
+# Optional npm package files
+package-lock.json
+.published
